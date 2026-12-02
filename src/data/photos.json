@@ -1,0 +1,100 @@
+{
+ "monstera-deliciosa": {
+  "src": "/plants/monstera-deliciosa.webp",
+  "title": "Fensterblatt (Monstera deliciosa)",
+  "credit": "blumenbiene",
+  "license": "BY 2.0",
+  "page": "https://www.flickr.com/photos/47439717@N05/6629764635"
+ },
+ "dracaena-trifasciata": {
+  "src": "/plants/dracaena-trifasciata.webp",
+  "title": "Four sprouts trying to escape their pots",
+  "credit": "el cajon yacht club",
+  "license": "BY 2.0",
+  "page": "https://www.flickr.com/photos/60944636@N00/28897552600"
+ },
+ "epipremnum-aureum": {
+  "src": "/plants/epipremnum-aureum.webp",
+  "title": "IMG_0462.JPG",
+  "credit": "amandicacom",
+  "license": "BY 2.0",
+  "page": "https://www.flickr.com/photos/23548303@N00/3523063985"
+ },
+ "ficus-elastica": {
+  "src": "/plants/ficus-elastica.webp",
+  "title": "A potted rubber plant sitting on top of an outdoor wall",
+  "credit": "Josh Pollock",
+  "license": "CC0 1.0",
+  "page": "https://wordpress.org/photos/photo/179620723e/"
+ },
+ "ficus-lyrata": {
+  "src": "/plants/ficus-lyrata.webp",
+  "title": "plaint pot",
+  "credit": "Unknown author",
+  "license": "CC0 1.0",
+  "page": "https://www.rawpixel.com/image/3282492/free-photo-image-house-plants-fig"
+ },
+ "zamioculcas-zamiifolia": {
+  "src": "/plants/zamioculcas-zamiifolia.webp",
+  "title": "Planta de Zamioculcas zamiifolia",
+  "credit": "floresyplantas.net",
+  "license": "BY-NC-SA 2.0",
+  "page": "https://www.flickr.com/photos/34602815@N07/4013710346"
+ },
+ "spathiphyllum-wallisii": {
+  "src": "/plants/spathiphyllum-wallisii.webp",
+  "title": "Phyllis",
+  "credit": "Noam, Jemima & Lila",
+  "license": "BY 2.0",
+  "page": "https://www.flickr.com/photos/45614997@N00/4917284415"
+ },
+ "pilea-peperomioides": {
+  "src": "/plants/pilea-peperomioides.webp",
+  "title": "Pilea peperomioides",
+  "credit": "Impluviatus22",
+  "license": "BY 2.0",
+  "page": "https://www.flickr.com/photos/62677676@N03/19389792260"
+ },
+ "aloe-vera": {
+  "src": "/plants/aloe-vera.webp",
+  "title": "Aloe Vera",
+  "credit": "missellyrh",
+  "license": "BY 2.0",
+  "page": "https://www.flickr.com/photos/95213275@N05/8691912018"
+ },
+ "dypsis-lutescens": {
+  "src": "/plants/dypsis-lutescens.webp",
+  "title": "Betelnusspalme (Areca catechu)",
+  "credit": "blumenbiene",
+  "license": "BY 2.0",
+  "page": "https://www.flickr.com/photos/47439717@N05/6303260075"
+ },
+ "alocasia-amazonica": {
+  "src": "/plants/alocasia-amazonica.webp",
+  "title": "Alocasia amazonica 'Polly'",
+  "credit": "Scott Zona",
+  "license": "BY-NC 2.0",
+  "page": "https://www.flickr.com/photos/12017190@N06/42122318412"
+ },
+ "echeveria-elegans": {
+  "src": "/plants/echeveria-elegans.webp",
+  "title": "Echeveria Pot",
+  "credit": "M.P.N.texan",
+  "license": "BY-NC 2.0",
+  "page": "https://www.flickr.com/photos/8113246@N02/26415914040"
+ },
+ "dracaena-marginata": {
+  "src": "/plants/dracaena-marginata.webp",
+  "title": "Dracaena marginata",
+  "credit": "booyaa",
+  "license": "BY-NC-SA 2.0",
+  "page": "https://www.flickr.com/photos/51286033@N00/356883797"
+ },
+ "_care-header": {
+  "src": "/images/care-header.jpg",
+  "title": "Care header — tropical leaves",
+  "credit": "rawpixel (public domain)",
+  "license": "CC0 1.0",
+  "page": "https://www.rawpixel.com/image/3286299/free-photo-image-flower-tropical-green"
+ }
+}

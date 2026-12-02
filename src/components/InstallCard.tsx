@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Download, Share, SquarePlus, X } from 'lucide-react';
 import { requestPersistentStorage, useInstall } from '../hooks/pwa';
 import { useToast } from './ui';
+import { asset } from '../lib/asset';
 
 const KEY = 'vd:installDismissed';
 
@@ -15,7 +16,7 @@ export function InstallCard({ dismissible }: { dismissible?: boolean }) {
   if (installed || hidden || (!canPrompt && !ios)) return null;
   return (
     <div className="install-card">
-      <img src="/pwa-192x192.png" alt="" className="install-icon" />
+      <img src={asset('pwa-192x192.png')} alt="" className="install-icon" />
       <div className="grow">
         <div style={{ fontWeight: 700 }}>Install Verdure as an app</div>
         {ios ? (

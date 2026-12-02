@@ -1,6 +1,7 @@
 import { db } from '../db/db';
 import type { Reminder } from '../types';
 import { DAY } from '../lib/format';
+import { asset } from '../lib/asset';
 
 /* ------------------------------------------------------------------
  * Reminders
@@ -44,7 +45,7 @@ export async function requestNotificationPermission(): Promise<NotificationPermi
 export function systemNotify(title: string, body: string) {
   if (!notificationsSupported() || Notification.permission !== 'granted') return false;
   try {
-    new Notification(title, { body, icon: '/favicon.svg', tag: title + body });
+    new Notification(title, { body, icon: asset('favicon.svg'), tag: title + body });
     return true;
   } catch {
     return false;

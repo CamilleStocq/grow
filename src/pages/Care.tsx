@@ -9,8 +9,9 @@ import { useGarden, speciesOf, useSessionState, type Garden } from '../hooks/dat
 import { CARE_BUCKETS, CareIcon, PlantThumb, TaskRow, useLogCare } from '../components/care';
 import { PlantVisual } from '../components/PlantVisual';
 import { fmtTemp } from '../lib/format';
+import { asset } from '../lib/asset';
 
-const CARE_HEADER = '/images/care-header.jpg';
+const CARE_HEADER = asset('images/care-header.jpg');
 import { EmptyState, Modal, Segmented, Switch, Val, useToast } from '../components/ui';
 import { CARE_META, CARE_TYPES, GROUP_COLOR, GROUP_LABEL, OTHER_CARE, type CareGroup } from '../lib/careMeta';
 import { addDays, ago, cx, diffDays, isoDate, longDate, relDay, sameDay, shortDate, startOfDay, uid, weekdayDate } from '../lib/format';

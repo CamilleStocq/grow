@@ -571,3 +571,22 @@ img, svg, video { max-width: 100%; }
   .settings-block .row > .input.grow { flex: 1 1 100%; }
   .segmented button { padding: 0 12px; }
 }
+
+/* ---------- INTRO — photo header like Care ---------- */
+.onb { display: flex; flex-direction: column; align-items: stretch; place-items: initial; padding: 0; min-height: 100dvh; }
+.onb-hero { position: relative; height: 62dvh; min-height: 380px; border-radius: 0 0 40px 40px; overflow: hidden; background: #2f5a1e; transition: height 0.6s var(--ease); }
+.onb-hero.small { height: 40dvh; min-height: 260px; }
+.onb-photo { position: absolute; inset: 0; background-size: cover; background-position: center; opacity: 0; transform: scale(1.06); transition: opacity 1s ease, transform 6s ease; }
+.onb-photo.on { opacity: 1; transform: scale(1); }
+.onb-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10, 30, 10, 0.15) 0%, rgba(10, 30, 10, 0) 35%, rgba(10, 30, 10, 0.55) 100%); }
+.onb-hero .onb-words { position: absolute; left: 28px; bottom: 34px; margin: 0; font-size: clamp(42px, 11vw, 56px); text-shadow: 0 4px 24px rgba(0, 0, 0, 0.3); }
+.onb-hero .onb-words span:nth-child(1) { color: #ffffff; }
+.onb-hero .onb-words span:nth-child(2) { color: #c8f08a; }
+.onb-hero .onb-words span:nth-child(3) { color: #9ee34a; }
+.onb-inner { width: min(440px, 100%); margin: 0 auto; padding: 26px 24px calc(24px + env(safe-area-inset-bottom)); flex: 1; justify-content: center; }
+@media (min-width: 900px) {
+  .onb { flex-direction: row; }
+  .onb-hero, .onb-hero.small { height: auto; min-height: 100dvh; flex: 1.2; border-radius: 0 40px 40px 0; }
+  .onb-inner { flex: 1; }
+  .onb-hero .onb-words { left: 56px; bottom: 64px; font-size: 72px; }
+}

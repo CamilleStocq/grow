@@ -96,5 +96,26 @@
   "credit": "rawpixel (public domain)",
   "license": "CC0 1.0",
   "page": "https://www.rawpixel.com/image/3286299/free-photo-image-flower-tropical-green"
+ },
+ "_intro-1": {
+  "src": "/images/intro-1.jpg",
+  "title": "Intro photo — Green tropical leaves background",
+  "credit": "rawpixel (public domain)",
+  "license": "CC0 1.0",
+  "page": "https://www.rawpixel.com/image/3286299/free-photo-image-flower-tropical-green"
+ },
+ "_intro-2": {
+  "src": "/images/intro-2.jpg",
+  "title": "Intro photo — A green umbrella",
+  "credit": "prague.czech.photo",
+  "license": "BY 2.0",
+  "page": "https://www.flickr.com/photos/99424477@N04/13398411133"
+ },
+ "_intro-3": {
+  "src": "/images/intro-3.jpg",
+  "title": "Intro photo — Canna",
+  "credit": "monteregina",
+  "license": "BY-NC-SA 2.0",
+  "page": "https://www.flickr.com/photos/7196003@N02/3883572127"
  }
 }

@@ -7,6 +7,9 @@ import './styles.css';
 import './pages.css';
 import './refs.css';
 import App from './App';
+import { disableZoom } from './lib/noZoom';
+
+disableZoom();
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

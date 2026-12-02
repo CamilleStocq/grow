@@ -549,3 +549,25 @@ img.cutout.framed { object-fit: cover !important; border-radius: 22px; aspect-ra
 }
 .pill-tabs { position: relative; z-index: 3; }
 .disc-ov .overview-plant > img { max-height: 230px; }
+
+/* ---------- fit the screen, no zoom ---------- */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; touch-action: manipulation; }
+html, body { max-width: 100%; overflow-x: clip; }
+img, svg, video { max-width: 100%; }
+/* iOS zooms into fields whose text is smaller than 16px: keep them at 16px on touch screens */
+@media (pointer: coarse) {
+  input, select, textarea, .input, .select, .textarea { font-size: 16px !important; }
+}
+/* small phones: full-bleed sheet without pushing the page wider than the screen */
+@media (max-width: 680px) {
+  .page.d3 { margin: 0; padding-left: 0; padding-right: 0; }
+}
+.settings-grid > * { min-width: 0; }
+.set-line .set-control { max-width: 100%; }
+.segmented { max-width: 100%; flex-wrap: wrap; }
+@media (max-width: 420px) {
+  .settings-block .row:has(> .select) { flex-wrap: wrap; }
+  .settings-block .row > .select { width: auto !important; flex: 1 1 140px; }
+  .settings-block .row > .input.grow { flex: 1 1 100%; }
+  .segmented button { padding: 0 12px; }
+}

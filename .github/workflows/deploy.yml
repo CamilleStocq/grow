@@ -23,9 +23,10 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      # "npm install" (not "npm ci") so Linux-only optional packages missing
-      # from a lockfile generated on Windows are still installed.
-      - run: npm install --no-audit --no-fund
+      # Install scripts are skipped: the app build does not need them, and
+      # onnxruntime-node (used only by the local photo tools) downloads native
+      # binaries in its install script, which fails on the runner.
+      - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
